@@ -1,3 +1,9 @@
+<!-- project-overview:start -->
+> **项目简介**：将 Telegram 频道转换为可独立部署的微博客，提供主题切换、RSS、搜索与 SEO 支持。
+>
+> 本仓库是 [miantiao-me/BroadcastChannel](https://github.com/miantiao-me/BroadcastChannel) 的 Fork；下方保留项目文档与原有署名。
+<!-- project-overview:end -->
+
 # BroadcastChannel
 
 **Turn your Telegram Channel into a MicroBlog.**
