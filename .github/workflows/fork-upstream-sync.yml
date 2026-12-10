@@ -46,7 +46,7 @@ jobs:
             echo '::error::Upstream changed a workflow; review that change before syncing.'
             exit 1
           fi
-          git -c core.hooksPath=/dev/null merge --no-commit --no-ff "$upstream"
+          git -c core.hooksPath=/dev/null -c user.name="Sync Validation" -c user.email="sync-validation@users.noreply.github.com" merge --no-commit --no-ff "$upstream"
           echo "tree=$(git write-tree)" >> "$GITHUB_OUTPUT"
           echo 'changed=true' >> "$GITHUB_OUTPUT"
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
